@@ -1,0 +1,41 @@
+# dot files
+/.vscode/launch.json
+/.settings
+/.eide/log
+/.eide.usr.ctx.json
+/.claude/
+
+# project out
+/build
+/bin
+/obj
+/out
+/Objects/
+/Listings/
+
+# eide template
+*.ept
+*.eide-template
+
+# local/generated media
+*.png
+
+# bundled CMSIS device templates not used by this project
+/.cmsis/device/
+
+# Keil user/build artifacts
+*.uvguix.*
+*.uvoptx
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.htm
+*.build_log.htm
